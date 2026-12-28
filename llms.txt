@@ -1,0 +1,60 @@
+# SpikeProfit
+
+> Performance marketing consultancy based in Bengaluru, India, serving brands in the United States, United Kingdom, Canada and India. Meta ads, Google ads, CRO, tracking, creative and production.
+
+## Key facts
+- CA$5.19M tracked revenue at 7.1x Meta ROAS across six Canadian accounts
+- 10.8x Google Ads ROAS across two North American accounts
+- 25 published case studies; 50+ clients; four brands taken to Shark Tank India
+- Contact: Akshay@spikeprofit.com, +91 89707 26056
+
+## Services
+- [Growth strategy and roadmaps](https://www.spikeprofit.com/services/strategy.html): We diagnose what is holding growth back across Meta, Google, tracking and your funnel, then hand you a prioritised 90-day roadmap: what to fix, what to test, what to scale and what each move is worth.
+- [Fractional head of performance](https://www.spikeprofit.com/services/fractional.html): A senior performance marketer embedded in your team part-time: setting targets, reviewing accounts, overseeing agencies and freelancers, and reporting to the founders.
+- [Meta Ads](https://www.spikeprofit.com/services/meta-ads.html): Facebook and Instagram campaigns for e-commerce, lead generation and charity lotteries. We rebuild the account around clean signal, a steady creative pipeline and a structure that lets winners scale.
+- [Google and YouTube Ads](https://www.spikeprofit.com/services/google-ads.html): Search, Shopping, Performance Max, Demand Gen and YouTube, run on tCPA and tROAS bidding with conversion values you can trust.
+- [Tracking and attribution](https://www.spikeprofit.com/services/tracking.html): We fix the signal before we touch the budget: GA4, Google Tag Manager, Meta Conversions API, server-side tagging and CRM outcomes sent back to the ad platforms.
+- [Conversion rate optimisation](https://www.spikeprofit.com/services/cro.html): A 1,000-point audit of homepage, product page, cart, checkout and mobile, run before spend goes up, because scaling ads into a leaky site just scales the leak.
+- [Creative strategy](https://www.spikeprofit.com/services/creative.html): Hooks, UGC, creator content and statics, briefed from what is converting in your account and refreshed before fatigue sets in.
+- [Account audits](https://www.spikeprofit.com/services/audits.html): A 90-day audit of your Meta and Google accounts: every campaign-week scored, every ad classified, every leak priced, with a 30-day turnaround plan.
+
+## Case studies
+- [Dryden Hospital Foundation](https://www.spikeprofit.com/case-studies/dryden.html): CA$4.06M in ticket sales at 9.19x ROAS
+- [United Way Thunder Bay](https://www.spikeprofit.com/case-studies/united-way.html): 7.6x in ten weeks from a standing start
+- [Kinsmen 50/50](https://www.spikeprofit.com/case-studies/kinsmen.html): CA$723K in tracked ticket sales at 4.03x
+- [Riverside Health Care](https://www.spikeprofit.com/case-studies/riverside.html): CA$190K tracked at 5.03x
+- [Vinia](https://www.spikeprofit.com/case-studies/vinia.html): A US$2.6M account, and a 90-day audit that found where US$444.7K leaked
+- [Two North American advertisers](https://www.spikeprofit.com/case-studies/google-na.html): 10.8x across two accounts: US$253K in, US$2.73M out
+- [Indian e-commerce brand](https://www.spikeprofit.com/case-studies/google-india.html): A ₹3.07 Cr quarter: 28.2K purchases from Search, Shopping and PMax
+- [The Pant Project](https://www.spikeprofit.com/case-studies/pant-project.html): ₹1.85 Cr in 37 days, revenue up 37%
+- [KingsClub](https://www.spikeprofit.com/case-studies/kingsclub.html): 6,723 membership leads at ₹166
+- [Good Monk](https://www.spikeprofit.com/case-studies/good-monk.html): Trust first, then the sale
+- [Paradyes](https://www.spikeprofit.com/case-studies/paradyes.html): A creator-led growth engine
+- [Woodensure](https://www.spikeprofit.com/case-studies/woodensure.html): −31% blended CAC while spend grew 1.8x
+- [Shiv-Liv Real Agents](https://www.spikeprofit.com/case-studies/shiv-liv.html): −39% cost per lead, +27% site visits
+- [Matador](https://www.spikeprofit.com/case-studies/matador.html): Stable CAC across EU markets, 1.8x better ROAS
+- [Seedfella](https://www.spikeprofit.com/case-studies/seedfella.html): 2.1x revenue from structured creative testing
+- [Ather](https://www.spikeprofit.com/case-studies/ather.html): −35% cost per lead for EV test rides
+- [Gamenation](https://www.spikeprofit.com/case-studies/gamenation.html): 40–50x ROAS in a buy-and-sell gaming marketplace
+- [Don't Tell Mama](https://www.spikeprofit.com/case-studies/dont-tell-mama.html): 5x weekday footfall, 8x ROI from digital
+- [Radisson Narsapura](https://www.spikeprofit.com/case-studies/radisson.html): More direct bookings, less paid to OTAs
+- [Nirvana International Spa](https://www.spikeprofit.com/case-studies/nirvana-spa.html): 3x booking leads, 40–46% lower cost per booking
+- [Apple International Spa](https://www.spikeprofit.com/case-studies/apple-spa.html): 2.7x booking leads, 35–45% lower cost per booking
+- [RC Heaven Spa](https://www.spikeprofit.com/case-studies/rc-heaven-spa.html): −41% cost per lead with intent filtering
+- [SundayTheSpa](https://www.spikeprofit.com/case-studies/sunday-spa.html): 2.2x monthly bookings from search plus retargeting
+- [Khatabook](https://www.spikeprofit.com/case-studies/khatabook.html): 300K → 450K monthly organic sessions in a high-difficulty fintech SERP
+- [EyeMyEye](https://www.spikeprofit.com/case-studies/eyemyeye.html): +50% organic visibility for an early-stage eyewear brand
+
+## Guides
+- [Meta is turning on Automatic Events for your Pixel: what to check before it does](https://www.spikeprofit.com/blog/meta-automatic-events-pixel-opt-out.html): Meta is switching on Automatic Events for existing Pixels after 30 days' notice. What it does, why it can double-count purchases, and how to decide whether to opt out.
+- [Meta's Lead Quality Preference setting: volume vs quality for lead ads](https://www.spikeprofit.com/blog/meta-lead-quality-preference-setting.html): Meta is testing a Lead Quality Preference slider for instant form campaigns. What it needs, which level to start on, and how to judge it on cost per qualified lead.
+- [The settings Google and Meta switched on for you this quarter (and how to check them)](https://www.spikeprofit.com/blog/google-meta-default-settings-audit-q4-2026.html): AI Max, PMax image extraction, auto-applied coupons, Meta promo codes, AI-written ad text and more were switched on by default in Q4 2026. A checklist to review them.
+- [AI Max for Search: should you turn it on?](https://www.spikeprofit.com/blog/ai-max-for-search-should-you-turn-it-on.html): AI Max for Search is now on by default for new campaigns built in Google Ads Editor. What it changes, the risks for lead gen and e-commerce, and how to test it safely.
+- [YouTube ads in 2026: Demand Gen, Shorts and what changed this quarter](https://www.spikeprofit.com/blog/youtube-ads-demand-gen-shorts-2026.html): How to run YouTube ads in 2026 with Demand Gen: Shorts-only ad groups, budgets, bidding guidance, promotion tags on Shorts and YouTube checkout, plus a test plan.
+- [AEO and GEO: how to get your brand cited by ChatGPT and Google AI Overviews](https://www.spikeprofit.com/blog/aeo-geo-get-cited-by-chatgpt-ai-overviews.html): Answer engine optimisation (AEO) and generative engine optimisation (GEO) explained: why AI search changes SEO, and the steps that make your brand citable.
+- [How to run Facebook and Instagram ads for a 50/50 draw](https://www.spikeprofit.com/blog/facebook-ads-for-50-50-draws.html): How hospital foundations and charities in Canada sell more 50/50 draw tickets with Meta ads: structure, bid caps, draw-cycle timing and creative, with real ROAS.
+- [Meta ads account audit: the checklist we use on seven-figure accounts](https://www.spikeprofit.com/blog/meta-ads-account-audit-checklist.html): A Meta (Facebook) ads audit checklist: saturation, frequency, creative decay, Audience Network, tracking and post-click leaks, from a US$2.6M account.
+- [Performance Max audit: is PMax just buying your own brand searches?](https://www.spikeprofit.com/blog/performance-max-audit-brand-cannibalisation.html): How to audit Google Performance Max campaigns: brand cannibalisation, asset groups, search themes, conversion goals and value-based bidding, with a 51.25x example.
+- [What a fractional head of performance marketing does (and when to hire one)](https://www.spikeprofit.com/blog/fractional-head-of-performance-marketing.html): What a fractional head of performance marketing does, how it differs from an agency or full-time hire, and the signs your brand needs one.
+- [Taking a D2C brand from India to the US, UK and Canada: a paid media playbook](https://www.spikeprofit.com/blog/expand-d2c-brand-to-us-uk-canada.html): A paid media playbook for Indian D2C brands entering the US, UK and Canada: market-by-market campaigns, localised creative, tracking, payments and checkout.
+- [Conversions API and offline conversions: teaching Meta what a good lead looks like](https://www.spikeprofit.com/blog/conversions-api-offline-conversions-lead-quality.html): How to send CRM outcomes back to Meta with the Conversions API so campaigns optimise for qualified leads and sales, not cheap form fills.
